@@ -1,5 +1,5 @@
 # A02
-A2 – IS117
+A2 – IS117 
 Part 1: Directions on Using GitHub.
 Step 1: Install the Required Software and Set Up Accounts
 1.	The first thing needed is the installation of Git (https://git-scm.com/) and Webstorm (https://www.jetbrains.com/webstorm/) 
