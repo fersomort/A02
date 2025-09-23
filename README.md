@@ -11,7 +11,7 @@
 <tab>2.	Select Version control “Git”. <br>
 <tab>3.	Enter the path to git.exe<br>
 <br>
-**<Step 3: Creating a Repository on GitHub** <br>
+**Step 3: Creating a Repository on GitHub** <br>
 <tab>1.	Once you are ready, go to GitHub and press on “+” <br>
 <tab>2.	Select “Create New Repository”<br>
 <tab>3.	Make the repository public/private depending on your preferences.<br>
@@ -56,7 +56,7 @@
 •	**Repository**: Central storage location for a project’s files and history.<br>
 
 
-Sources
+**Sources**
 1. Beer, B. (2018). Introducing GitHub. 2ed. O’Reilly Press.
 2. Jetbrains. (2019). Git. Retrieved September 23, 2025, from https://www.jetbrains.com/help/webstorm/using-git-integration.html
 3. GitHub (2019) GitHub Guides Tutorial. Retrieved September 23, 2025, from https://guides.github.com/activities/hello-world/21
