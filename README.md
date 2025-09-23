@@ -36,18 +36,19 @@ Step 7: Step up Pages on GitHub
 
 Part 2: Glossary 
 Bold each of the Glossary words as you use them.  Bold ONLY the glossary word.
-•	Branch: Lightweight, movable pointer to a commit, representing a separate line of development in a repository.
-•	Clone: Creating a local copy of a remote repository.
-•	Commit: A snapshot of your repository at a specific point in time, marked by a unique ID and a message.
-•	Fetch: The process of downloading commits from a remote repository to your local repository without integrating them.
-•	GIT: Free and open-source version control system that handles projects with speed and efficiency.
-•	GitHub: Web-based service for vision control. When using Git, it provides features like collaboration and issue tracking. 
-•	Merge: Process of combining a separate line of development into another.
-•	Merge Conflict: A situation where Git can’t automatically reconcile changes made by two different people on the same line of code.
-•	Push: Sending local commits to a repository.
-•	Pull: Downloading changes from a repository and automatically merging them into the current branch.
-•	Remote: Repository hosted on GitHub that you can make changes from everywhere.
-•	Repository: Central storage location for a project’s files and history.
+•	**Branch**: Lightweight, movable pointer to a commit, representing a separate line of development in a repository.
+•	**Clone**: Creating a local copy of a remote repository.
+•	**Commit**: A snapshot of your repository at a specific point in time, marked by a unique ID and a message.
+•	**Fetch**: The process of downloading commits from a remote repository to your local repository without integrating them.
+•	**GIT**: Free and open-source version control system that handles projects with speed and efficiency.
+•	**GitHub**: Web-based service for vision control. When using Git, it provides features like collaboration and issue tracking. 
+•	**Merge**: Process of combining a separate line of development into another.
+•	**Merge** **Conflict**: A situation where Git can’t automatically reconcile changes made by two different people on the same line of code.
+•	**Push**: Sending local commits to a repository.
+•	**Pull**: Downloading changes from a repository and automatically merging them into the current branch.
+•	**Remote**: Repository hosted on GitHub that you can make changes from everywhere.
+•	**Repository**: Central storage location for a project’s files and history.
+
 
 Sources
 1. Beer, B. (2018). Introducing GitHub. 2ed. O’Reilly Press.
