@@ -49,4 +49,11 @@ Bold each of the Glossary words as you use them.  Bold ONLY the glossary word.
 •	Remote: Repository hosted on GitHub that you can make changes from everywhere.
 •	Repository: Central storage location for a project’s files and history.
 
+Sources
+1. Beer, B. (2018). Introducing GitHub. 2ed. O’Reilly Press.
+2. Jetbrains. (2019). Git. Retrieved September 23, 2025, from https://www.jetbrains.com/help/webstorm/using-git-integration.html
+3. GitHub (2019) GitHub Guides Tutorial. Retrieved September 23, 2025, from https://guides.github.com/activities/hello-world/21
+4. GitHub Docs. (n.d.). Getting started with GitHub. Retrieved September 23, 2025, from https://docs.github.com/en/get-started
+5. GitHub Desktop. (n.d.). A desktop client for GitHub. Retrieved September 23, 2025, from https://desktop.github.com/
+6. Hendela, A. (2019). Introduction to Github and Webstorm. Retrieved September 23, 2025, from https://njit.instructure.com/courses/58103/files/8421330?module_item_id=1775632
 
