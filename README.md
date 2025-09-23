@@ -1,13 +1,14 @@
-# A02
-A2 – IS117 
-Part 1: Directions on Using GitHub.
-Step 1: Install the Required Software and Set Up Accounts
-1.	The first thing needed is the installation of Git (https://git-scm.com/) and Webstorm (https://www.jetbrains.com/webstorm/) 
-2.	Download the IDE from the link provided above.
-3.	Click the following link and log in/create an account with your email. (https://github.com/join)
-Step 2: Connect GitHub with Webstorm
-1.	Go to System Preferences (You can click Ctrl+Alt+S) 
-2.	Select Version control “Git”.
+# A02 
+Part 1: Directions on Using GitHub.<br>
+
+<strong>Step 1: Install the Required Software and Set Up Accounts</strong><br>
+<tab>1.	The first thing needed is the installation of Git (https://git-scm.com/) and Webstorm (https://www.jetbrains.com/webstorm/) <br>
+<tab>2.	Download the IDE from the link provided above.<br>
+<tab>3.	Click the following link and log in/create an account with your email. (https://github.com/join)<br>
+<br>
+**Step 2: Connect GitHub with Webstorm**<br>
+<tab>1.	Go to System Preferences (You can click Ctrl+Alt+S) <br>
+<tab>2.	Select Version control “Git”. <br>
 3.	Enter the path to git.exe
 Step 3: Creating a Repository on GitHub
 1.	Once you are ready, go to GitHub and press on “+”
